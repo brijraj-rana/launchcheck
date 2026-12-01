@@ -376,3 +376,5 @@ launchcheck --checks            # every check as JSON, with how to fix it
 ## License
 
 [MIT](LICENSE)
+
+Designed by [Brijraj Rana](https://www.brijrajrana.com) and built with AI coding tools. More about Launchcheck at [brijrajrana.com/work/launchcheck](https://www.brijrajrana.com/work/launchcheck).
